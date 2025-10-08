@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Tint&family=Bytesized&family=Pacifico&family=Tektur:wdth,wght@81.7,400..900&display=swap');
+
+
+body{
+    margin: 80px;
+    
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    margin: 10px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin-right: 20px;
+}
+div h1{
+    font-size: 30px;
+    
+}
+.pacifico-regular {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  .flexContenedor {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  p{
+    font-size: 20px;
+    color: darkgray;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  h3{
+    font-size: 25px;
+   font-family: 'Times New Roman', Times, serif;
+  }
+  h2{
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 20px;
+  }
+  div{
+    padding: 10px;
+  }
